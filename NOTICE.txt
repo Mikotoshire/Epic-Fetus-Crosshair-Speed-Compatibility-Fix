@@ -1,0 +1,10 @@
+Epic Fetus Crosshair Speed Compatibility Fix
+Copyright (C) 2026 Mikotoshire
+SPDX-License-Identifier: GPL-3.0-only
+
+The original Lua code is distributed under the GNU General Public License,
+version 3 only. See LICENSE for the full terms. The editable Lua source is
+included as main.lua. The software comes without any warranty.
+
+This license does not grant rights to The Binding of Isaac, Steam Workshop
+media, game assets, trademarks or third-party material.

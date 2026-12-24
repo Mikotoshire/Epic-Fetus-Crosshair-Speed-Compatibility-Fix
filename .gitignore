@@ -1,0 +1,9 @@
+# Only these reviewed mod files belong in the public repository.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/NOTICE.txt
+!/main.lua
+!/metadata.xml
